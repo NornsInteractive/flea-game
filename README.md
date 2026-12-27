@@ -1,5 +1,9 @@
 # <img src="./assets/images/flea-game.png" width="80" height="80"> Flea Game [![build and deploy](https://img.shields.io/github/actions/workflow/status/huazie/huazie.github.io/pages.yml?branch=main&label=build%20and%20deploy&logo=github)](https://github.com/huazie/huazie.github.io/actions/workflows/pages.yml) [![license](https://img.shields.io/badge/license-MIT-orange)](https://github.com/huazie/hexo-theme-diversity/blob/main/LICENSE) [![GitHub Repo stars](https://img.shields.io/github/stars/huazie/flea-game?style=flat)](https://github.com/huazie/flea-game/stargazers)
 
+[English](README.en.md) · 简体中文
+
+本仓库为 [Huazie 上游 Flea Game](https://github.com/huazie/flea-game) 镜像/分支，保留原作者、项目图标与许可证。下面的状态来自上游目录，不代表本镜像重新测试了每个游戏。
+
 Flea Game是一个基于Web技术的小游戏合集项目，旨在提供一系列简单有趣、易于访问的浏览器游戏。每个游戏都使用纯HTML、CSS和JavaScript实现，无需安装，打开浏览器即可游玩。
 
 ## 🎯 游戏列表
@@ -27,11 +31,17 @@ Flea Game是一个基于Web技术的小游戏合集项目，旨在提供一系�
 - 🎮🎮🎮 进阶级：需要较强的思维能力和技巧
 - 🎮🎮🎮🎮 专家级：需要深度思考和复杂策略
 
+## 第一次玩
+
+访问本地服务首页，选择 [贪吃蛇](snake/)；用方向键或触屏按钮让蛇移动、吃食物并避开墙壁及自身。空格暂停/继续、R 重开。也可选择数独、2048 等；每个目录附独立规则说明。进度和高分依赖浏览器 LocalStorage，不保证跨设备同步；清除站点数据可能丢失本机记录。
+
+无需账号或后端。如果页面从 file:// 打开时游戏卡片加载失败，通过静态 HTTP server 启动，因为主页面需要读取 `config/games.json`。若样式/图片缺失，检查完整 assets 与游戏目录是否被复制。
+
 ## 🚀 快速开始
 
 1. 克隆项目
 ```bash
-git clone https://github.com/huazie/flea-game.git
+git clone https://github.com/NornsInteractive/flea-game.git
 cd flea-game
 ```
 
@@ -120,3 +130,5 @@ flea-game/
 ## 👏 致谢
 
 感谢所有为这个项目做出贡献的开发者和游戏爱好者。
+
+本地服务器运行后打开终端打印的地址即可；部署需保留根 index、assets、config 和全部游戏目录及相对路径。上游 [Huazie](https://github.com/huazie/flea-game) 保留原贡献与项目来源。本文未运行全部游戏或部署。
